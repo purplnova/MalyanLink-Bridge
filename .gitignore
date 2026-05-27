@@ -1,0 +1,33 @@
+# Credentials — never commit these
+secrets.h
+wifi.h
+*.pw
+
+# NOTE on config.h:
+# It IS tracked in this repo with placeholder values so fresh clones compile
+# out of the box. If you fork and modify it with real credentials, either
+# reset before push OR add `MalyanLink_Bridge_v3/config.h` here yourself.
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.partitions.bin
+*.bootloader.bin
+
+# Arduino IDE 2 debug files
+debug.cfg
+debug_custom.json
+esp32.svd
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
