@@ -140,6 +140,6 @@ Pull requests welcome.
 
 ---
 
-Part of [PURPLNOVA](https://purplnova.ddnsfree.com/) · Built in Braunschweig, Germany
+Part of [PURPLNOVA](https://purplnova.com/) · Built in Braunschweig, Germany
 
 [Deutsche Version: README.de.md](README.de.md)
